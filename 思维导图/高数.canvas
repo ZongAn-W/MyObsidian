@@ -782,6 +782,24 @@
 			"y": 6570,
 			"width": 250,
 			"height": 60
+		},
+		{
+			"id": "c7bcc067d8c41365",
+			"type": "text",
+			"text": "## [[三角有理函数的积分]]",
+			"x": 448,
+			"y": 6660,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "6c291766d841450d",
+			"type": "text",
+			"text": "## [[常见的三角有理函数积分法]]",
+			"x": 448,
+			"y": 6750,
+			"width": 250,
+			"height": 60
 		}
 	],
 	"edges": [
@@ -1385,6 +1403,20 @@
 			"fromNode": "491bf9d68ebe1458",
 			"fromSide": "right",
 			"toNode": "8d7cb60e5a2a059d",
+			"toSide": "left"
+		},
+		{
+			"id": "1d6ec4646691ec4b",
+			"fromNode": "491bf9d68ebe1458",
+			"fromSide": "right",
+			"toNode": "c7bcc067d8c41365",
+			"toSide": "left"
+		},
+		{
+			"id": "699610dce3042f00",
+			"fromNode": "491bf9d68ebe1458",
+			"fromSide": "right",
+			"toNode": "6c291766d841450d",
 			"toSide": "left"
 		}
 	]
