@@ -59,7 +59,11 @@
 		{"id":"2e8bd6bbb7d1b24d","type":"text","text":"## [[基础解系及齐次线性方程组的通解]]","x":840,"y":4080,"width":250,"height":60},
 		{"id":"dba9242e3bbd1f13","type":"text","text":"## [[具体型齐次线性方程组的求解]]","x":840,"y":4170,"width":250,"height":60},
 		{"id":"0eddbcdecd162965","type":"text","text":"## [[非齐次线性方程组解的性质]]","x":840,"y":4260,"width":250,"height":60},
-		{"id":"98f80b8226676b0b","type":"text","text":"## [[具体型非齐次线性方程组的通解求法]]","x":840,"y":4350,"width":250,"height":60}
+		{"id":"98f80b8226676b0b","type":"text","text":"## [[具体型非齐次线性方程组的通解求法]]","x":840,"y":4350,"width":250,"height":60},
+		{"id":"018a4acff52e6b76","type":"text","text":"# 特征值与特征向量","x":420,"y":4440,"width":250,"height":60},
+		{"id":"4f4298c65620469a","type":"text","text":"## [[特征值与特征向量的概念]]","x":840,"y":4440,"width":250,"height":60},
+		{"id":"79bb6e53acfdbf6b","type":"text","text":"## [[A的特征值和特征向量的求法]]","x":840,"y":4530,"width":250,"height":60},
+		{"id":"ed92c7aaa2da66d5","type":"text","text":"## [[特征值的性质]]","x":840,"y":4620,"width":250,"height":60}
 	],
 	"edges":[
 		{"id":"74a98697b60ac528","fromNode":"dc259681894a4d44","fromSide":"right","toNode":"1d72f5025416cb45","toSide":"left"},
@@ -120,6 +124,10 @@
 		{"id":"bcf236bc3077099d","fromNode":"2aad26a604098185","fromSide":"right","toNode":"2e8bd6bbb7d1b24d","toSide":"left"},
 		{"id":"d086a81a75819d56","fromNode":"2aad26a604098185","fromSide":"right","toNode":"dba9242e3bbd1f13","toSide":"left"},
 		{"id":"a0b1e79786102ff4","fromNode":"2aad26a604098185","fromSide":"right","toNode":"0eddbcdecd162965","toSide":"left"},
-		{"id":"7063175dfd90e8ec","fromNode":"2aad26a604098185","fromSide":"right","toNode":"98f80b8226676b0b","toSide":"left"}
+		{"id":"7063175dfd90e8ec","fromNode":"2aad26a604098185","fromSide":"right","toNode":"98f80b8226676b0b","toSide":"left"},
+		{"id":"15327d524dd1612a","fromNode":"dc259681894a4d44","fromSide":"right","toNode":"018a4acff52e6b76","toSide":"left"},
+		{"id":"22144d3f4c7f1c5f","fromNode":"018a4acff52e6b76","fromSide":"right","toNode":"4f4298c65620469a","toSide":"left"},
+		{"id":"5c1189ca6f51caf8","fromNode":"018a4acff52e6b76","fromSide":"right","toNode":"79bb6e53acfdbf6b","toSide":"left"},
+		{"id":"0a0dbeb967d01e9d","fromNode":"018a4acff52e6b76","fromSide":"right","toNode":"ed92c7aaa2da66d5","toSide":"left"}
 	]
 }

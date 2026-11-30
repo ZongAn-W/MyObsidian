@@ -602,6 +602,141 @@
 			"y": 4590,
 			"width": 250,
 			"height": 60
+		},
+		{
+			"id": "6c55f78d243e798a",
+			"type": "text",
+			"text": "### [[凹凸性与拐点]]",
+			"x": 880,
+			"y": 4680,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "f2445cecc7d48a8b",
+			"type": "text",
+			"text": "### [[凹凸性的判定定理]]",
+			"x": 880,
+			"y": 4770,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "71050e3c39e6d548",
+			"type": "text",
+			"text": "### [[求曲线的凹凸区间及拐点]]",
+			"x": 880,
+			"y": 4860,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "a521b01f72613151",
+			"type": "text",
+			"text": "### [[曲率]]",
+			"x": 880,
+			"y": 4950,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "e9e249d6b9b7822a",
+			"type": "text",
+			"text": "### [[曲率圆与曲率半径]]",
+			"x": 880,
+			"y": 5040,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "491bf9d68ebe1458",
+			"type": "text",
+			"text": "# 不定积分",
+			"x": -20,
+			"y": 5400,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "7a225bb380e0f890",
+			"type": "text",
+			"text": "## [[原函数与不定积分的概念]]",
+			"x": 448,
+			"y": 5400,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "7de4102c462c15f4",
+			"type": "text",
+			"text": "## [[基本积分公式]]",
+			"x": 448,
+			"y": 5490,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "ae46f99bbb82a93c",
+			"type": "text",
+			"text": "## [[不定积分的性质]]",
+			"x": 448,
+			"y": 5580,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "17b3f360ecbafd0e",
+			"type": "text",
+			"text": "## [[凑微分法]]",
+			"x": 448,
+			"y": 5670,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "37018bae89d6913a",
+			"type": "text",
+			"text": "## [[常见的凑微分公式]]",
+			"x": 448,
+			"y": 5760,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "650f8a96cf918ee3",
+			"type": "text",
+			"text": "## [[换元积分法]]",
+			"x": 448,
+			"y": 5850,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "67a16b230dd7efbc",
+			"type": "text",
+			"text": "## [[常见的几种换元积分法]]",
+			"x": 448,
+			"y": 5940,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "1ef2d7c1c0d8b6b1",
+			"type": "text",
+			"text": "## [[分部积分法]]",
+			"x": 448,
+			"y": 6030,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "90742b3c010d6181",
+			"type": "text",
+			"text": "## [[u和v的选取原则]]",
+			"x": 448,
+			"y": 6120,
+			"width": 250,
+			"height": 60
 		}
 	],
 	"edges": [
@@ -1065,6 +1200,111 @@
 			"fromNode": "4a5b0f535560a299",
 			"fromSide": "right",
 			"toNode": "9b657c604e1db84a",
+			"toSide": "left"
+		},
+		{
+			"id": "14be82c859a81c04",
+			"fromNode": "4a5b0f535560a299",
+			"fromSide": "right",
+			"toNode": "6c55f78d243e798a",
+			"toSide": "left"
+		},
+		{
+			"id": "3592f92af85f3441",
+			"fromNode": "4a5b0f535560a299",
+			"fromSide": "right",
+			"toNode": "f2445cecc7d48a8b",
+			"toSide": "left"
+		},
+		{
+			"id": "2700be48b9822611",
+			"fromNode": "4a5b0f535560a299",
+			"fromSide": "right",
+			"toNode": "71050e3c39e6d548",
+			"toSide": "left"
+		},
+		{
+			"id": "cf076f78f363943b",
+			"fromNode": "4a5b0f535560a299",
+			"fromSide": "right",
+			"toNode": "a521b01f72613151",
+			"toSide": "left"
+		},
+		{
+			"id": "1796de414417c378",
+			"fromNode": "4a5b0f535560a299",
+			"fromSide": "right",
+			"toNode": "e9e249d6b9b7822a",
+			"toSide": "left"
+		},
+		{
+			"id": "ac219b6146113d51",
+			"fromNode": "8c95eb5070659d56",
+			"fromSide": "right",
+			"toNode": "491bf9d68ebe1458",
+			"toSide": "left"
+		},
+		{
+			"id": "3eb59334d1abf04d",
+			"fromNode": "491bf9d68ebe1458",
+			"fromSide": "right",
+			"toNode": "7a225bb380e0f890",
+			"toSide": "left"
+		},
+		{
+			"id": "6fa54ab26af24c94",
+			"fromNode": "491bf9d68ebe1458",
+			"fromSide": "right",
+			"toNode": "7de4102c462c15f4",
+			"toSide": "left"
+		},
+		{
+			"id": "261e344bf6ef57e2",
+			"fromNode": "491bf9d68ebe1458",
+			"fromSide": "right",
+			"toNode": "ae46f99bbb82a93c",
+			"toSide": "left"
+		},
+		{
+			"id": "6cfcaf18679be649",
+			"fromNode": "491bf9d68ebe1458",
+			"fromSide": "right",
+			"toNode": "17b3f360ecbafd0e",
+			"toSide": "left"
+		},
+		{
+			"id": "facba5d5528e323b",
+			"fromNode": "491bf9d68ebe1458",
+			"fromSide": "right",
+			"toNode": "37018bae89d6913a",
+			"toSide": "left"
+		},
+		{
+			"id": "6b177b5f2ec1488f",
+			"fromNode": "491bf9d68ebe1458",
+			"fromSide": "right",
+			"toNode": "650f8a96cf918ee3",
+			"toSide": "left"
+		},
+		{
+			"id": "328de20cc3272066",
+			"fromNode": "491bf9d68ebe1458",
+			"fromSide": "right",
+			"toNode": "67a16b230dd7efbc",
+			"toSide": "left"
+		},
+		{
+			"id": "3a9171e86d40d58e",
+			"fromNode": "491bf9d68ebe1458",
+			"fromSide": "right",
+			"toNode": "1ef2d7c1c0d8b6b1",
+			"toSide": "left"
+		},
+		{
+			"id": "21b24a638bc9b247",
+			"fromNode": "491bf9d68ebe1458",
+			"fromSide": "right",
+			"toNode": "90742b3c010d6181",
 			"toSide": "left"
 		}
 	]
