@@ -800,6 +800,15 @@
 			"y": 6750,
 			"width": 250,
 			"height": 60
+		},
+		{
+			"id": "8c374a526364ff8d",
+			"type": "text",
+			"text": "## [[万能公式法]]",
+			"x": 448,
+			"y": 6840,
+			"width": 250,
+			"height": 60
 		}
 	],
 	"edges": [
@@ -1417,6 +1426,13 @@
 			"fromNode": "491bf9d68ebe1458",
 			"fromSide": "right",
 			"toNode": "6c291766d841450d",
+			"toSide": "left"
+		},
+		{
+			"id": "7b36716e80cf7349",
+			"fromNode": "491bf9d68ebe1458",
+			"fromSide": "right",
+			"toNode": "8c374a526364ff8d",
 			"toSide": "left"
 		}
 	]
