@@ -737,6 +737,51 @@
 			"y": 6120,
 			"width": 250,
 			"height": 60
+		},
+		{
+			"id": "4fdaa50fa0fc0dba",
+			"type": "text",
+			"text": "## [[有理分式的积分]]",
+			"x": 448,
+			"y": 6210,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "aa15195696c7bccc",
+			"type": "text",
+			"text": "## [[假分式的分解]]",
+			"x": 448,
+			"y": 6300,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "26ca172df97c00ad",
+			"type": "text",
+			"text": "## [[真分式的分解]]",
+			"x": 448,
+			"y": 6390,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "ec7006b1fb18cb19",
+			"type": "text",
+			"text": "## [[待定系数法]]",
+			"x": 448,
+			"y": 6480,
+			"width": 250,
+			"height": 60
+		},
+		{
+			"id": "8d7cb60e5a2a059d",
+			"type": "text",
+			"text": "## [[最简真分式的积分]]",
+			"x": 448,
+			"y": 6570,
+			"width": 250,
+			"height": 60
 		}
 	],
 	"edges": [
@@ -1305,6 +1350,41 @@
 			"fromNode": "491bf9d68ebe1458",
 			"fromSide": "right",
 			"toNode": "90742b3c010d6181",
+			"toSide": "left"
+		},
+		{
+			"id": "8db6e3b304fbb067",
+			"fromNode": "491bf9d68ebe1458",
+			"fromSide": "right",
+			"toNode": "4fdaa50fa0fc0dba",
+			"toSide": "left"
+		},
+		{
+			"id": "bd6ad9eb6bc10cc5",
+			"fromNode": "491bf9d68ebe1458",
+			"fromSide": "right",
+			"toNode": "aa15195696c7bccc",
+			"toSide": "left"
+		},
+		{
+			"id": "28ce4652ffa441a8",
+			"fromNode": "491bf9d68ebe1458",
+			"fromSide": "right",
+			"toNode": "26ca172df97c00ad",
+			"toSide": "left"
+		},
+		{
+			"id": "b41bdbbeaddb2cb3",
+			"fromNode": "491bf9d68ebe1458",
+			"fromSide": "right",
+			"toNode": "ec7006b1fb18cb19",
+			"toSide": "left"
+		},
+		{
+			"id": "1a674b7929c5c018",
+			"fromNode": "491bf9d68ebe1458",
+			"fromSide": "right",
+			"toNode": "8d7cb60e5a2a059d",
 			"toSide": "left"
 		}
 	]
